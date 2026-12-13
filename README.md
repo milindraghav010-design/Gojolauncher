@@ -14,7 +14,7 @@
 ---
 
 ## 📥 Download & Installation
-1. Go to the [**Releases**](https://github.com) page.
+1. Go to the [**Releases**](https://github.com/milindraghav010-design/Gojolauncher/releases/tag/v1.0.0) page.
 2. Download the latest **`GojoLauncher_patched_v2.apk`** file.
 3. Open the APK on your Android device and allow installation from unknown sources if prompted.
 4. Launch the app, configure your profile and RAM settings, and start playing.
